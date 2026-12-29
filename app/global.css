@@ -1,0 +1,117 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-cream: #fdfcef;
+  --color-olive: #5A6932;
+  --color-yellow: #f5ffbc;
+}
+
+@theme inline {
+  --font-heading: var(--font-jubilat);
+  --font-body: var(--font-alegreya);
+}
+
+::selection {
+  background-color: #47a3f3;
+  color: #fefefe;
+}
+
+html {
+  min-width: 360px;
+  color-scheme: dark;
+  font-size: clamp(1rem, 0.6rem + 0.6vw, 1.375rem);
+}
+
+@layer components {
+  .site-header {
+    @apply flex items-center justify-between border-b-4 border-olive px-6 py-4 text-cream md:px-12 md:py-6;
+  }
+
+  .site-name {
+    @apply font-heading text-2xl md:text-3xl;
+  }
+
+  .site-nav {
+    @apply flex gap-4 text-base md:text-xl;
+  }
+}
+
+/* Blog styles */
+:root {
+  --sh-class: #4c97f8;
+  --sh-identifier: white;
+  --sh-sign: #8996a3;
+  --sh-string: #0fa295;
+  --sh-keyword: #f47067;
+  --sh-comment: #a19595;
+  --sh-jsxliterals: #6266d1;
+  --sh-property: #e25a1c;
+  --sh-entity: #e25a1c;
+}
+
+.prose .anchor {
+  @apply absolute invisible no-underline;
+  margin-left: -1em;
+  padding-right: 0.5em;
+  width: 80%;
+  max-width: 700px;
+}
+
+.prose .anchor:after {
+  @apply text-neutral-400;
+  content: '#';
+}
+
+.anchor:hover,
+.prose *:hover > .anchor {
+  @apply visible;
+}
+
+.prose a {
+  @apply underline underline-offset-2;
+}
+
+.prose p {
+  @apply my-4;
+}
+
+.prose h1 {
+  @apply text-4xl font-medium tracking-tight mt-6 mb-2;
+}
+
+.prose h2,
+.prose h3 {
+  @apply text-xl font-medium tracking-tight mt-6 mb-2;
+}
+
+.prose h4 {
+  @apply text-lg font-medium tracking-tight mt-6 mb-2;
+}
+
+.prose strong {
+  @apply font-medium;
+}
+
+.prose ul {
+  @apply list-disc pl-6;
+}
+
+.prose ol {
+  @apply list-decimal pl-6;
+}
+
+.prose pre {
+  @apply bg-neutral-900 rounded-lg overflow-x-auto py-2 px-3 text-sm;
+}
+
+.prose code {
+  @apply px-1 py-0.5 rounded-lg;
+}
+
+.prose pre code {
+  @apply p-0;
+}
+
+.title {
+  text-wrap: balance;
+}
