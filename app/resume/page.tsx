@@ -1,4 +1,9 @@
-export const metadata = { title: 'My Résumé' }
+import type { Metadata } from 'next'
+export const metadata: Metadata = {
+  title: {
+    absolute: 'My Résumé - Kyle Newton',
+  },
+}
 
 export default function Resume() {
   return (
@@ -7,10 +12,11 @@ export default function Resume() {
         <div className="mx-auto max-w-4xl px-6 py-16 text-xl">
           <p>I am a multidisciplinary designer with over a decade of professional experience partnering with organizations and communities to address complex social challenges. Through human-centered research, participatory co-design methods, and creative problem-solving, I uncover deep insights about real needs and create strategic solutions that drive meaningful impact. My work spans user experience design, communication design, service design, and branding. I thrive when collaborating within cross-disciplinary teams working on initiatives that create positive change in people's lives. </p>
           <a
-            href="https://drive.google.com/file/d/1-fSMrpjrHEDtQ7zS2GR9GZNTn9JrsCHx/view?usp=sharing"
+            href="/resume.pdf"
             target="_blank"
             rel="noreferrer"
             className="mt-8 inline-block rounded-full bg-olive px-8 py-3 font-bold text-cream"
+            download="resume_knewton.pdf"
           >
             Download Résumé as PDF
           </a>
