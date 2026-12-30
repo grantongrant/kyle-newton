@@ -4,7 +4,7 @@ export function Footer() {
   return (
     <footer className={`${container} flex flex-col justify-between gap-8 py-12 text-cream md:flex-row`}>
         <div>
-          <p className="mb-3 font-heading text-4xl">Kyle Newton</p>
+          <a href="/" className="site-name">Kyle Newton</a>
           <p className="text-lg font-bold">
             Multidisciplinary Designer
             <br />
